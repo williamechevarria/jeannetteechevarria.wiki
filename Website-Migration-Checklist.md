@@ -1,5 +1,3 @@
-
-# Website Migration Checklist
 ## Jeannette Echevarria Real Estate Site
 
 ---
